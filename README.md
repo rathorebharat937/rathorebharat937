@@ -40,6 +40,6 @@
 
 ### 📫 Connect With Me
 <p align="center">
-  <a href="https://linkedin.com/in/YOURPROFILE"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin"></a>
-  <a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Email-red?logo=gmail"></a>
+  <a href="https://linkedin.com/in/rathorebharat937"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin"></a>
+  <a href="mailto:rathorebharat937@gmail.com"><img src="https://img.shields.io/badge/Email-red?logo=gmail"></a>
 </p>
