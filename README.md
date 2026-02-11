@@ -9,7 +9,7 @@
 
 ### 🧑‍💻 About Me
 - 🎓 B.Tech Computer Science Student  
-- 💻 Currently learning **Full Stack + DSA in Java**  
+- 💻 Currently learning ** Java Full Stack + DSA in Java**  
 - 🔥 Interested in Web Development & System Design  
 - 🎯 Goal: Internship in 2026  
 
