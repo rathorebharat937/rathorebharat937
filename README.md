@@ -32,9 +32,8 @@
 ---
 
 ### 🚀 Projects
-- 🔹 Car Booking Platform (Spring Boot)
-- 🔹 Nevisense Project (LiDAR for visually impaired)
-- 🔹 Food Wastage Research Paper
+- 🔹 smart-road-accident-blackspot-analyzer
+- 🔹 Human Posture Detection System 
 
 ---
 
